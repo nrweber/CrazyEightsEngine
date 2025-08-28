@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CrazyEightsEngine", "CrazyEightsEngine\CrazyEightsEngine.csproj", "{4B06A951-AEF5-471A-9524-F8ACC4ADBB1E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CrazyEightsEngine.Test", "CrazyEightsEngine.Test\CrazyEightsEngine.Test.csproj", "{F58C402D-1CEB-4A4A-BBE9-1F33843780B6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4B06A951-AEF5-471A-9524-F8ACC4ADBB1E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B06A951-AEF5-471A-9524-F8ACC4ADBB1E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B06A951-AEF5-471A-9524-F8ACC4ADBB1E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B06A951-AEF5-471A-9524-F8ACC4ADBB1E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F58C402D-1CEB-4A4A-BBE9-1F33843780B6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F58C402D-1CEB-4A4A-BBE9-1F33843780B6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F58C402D-1CEB-4A4A-BBE9-1F33843780B6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F58C402D-1CEB-4A4A-BBE9-1F33843780B6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
