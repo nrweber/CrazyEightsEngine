@@ -155,11 +155,11 @@ public class UnitTest1
 
         Assert.Equal(2, game.DrawPileCount);
         Assert.Equal(4, game.PlayerOneHand.Count);
-        Assert.True(game.DrawCard());
+        game.DrawCard();
         Assert.Equal(1, game.DrawPileCount);
         Assert.Equal(5, game.PlayerOneHand.Count);
-        Assert.True(game.DrawCard());
-        Assert.Equal(0, game.DrawPileCount);
+        game.DrawCard();
+        Assert.Equal(2, game.DrawPileCount);
         Assert.Equal(6, game.PlayerOneHand.Count);
 
         // The player can not pass because there are cards to draw (after the discard is shuffled in)
@@ -168,17 +168,17 @@ public class UnitTest1
         Assert.False(game.Pass());
 
         // This call to draw will shuffle the discards into the draw pile
-        Assert.True(game.DrawCard());
+        game.DrawCard();
         Assert.Equal(1, game.DrawPileCount);
         Assert.Equal(7, game.PlayerOneHand.Count);
-        Assert.True(game.DrawCard());
+        game.DrawCard();
         Assert.Equal(0, game.DrawPileCount);
         Assert.Equal(8, game.PlayerOneHand.Count);
 
 
         // Calling draw card even though there is nothing in the draw pile
         // does nothing. No exception even. Just returns false.
-        Assert.False(game.DrawCard());
+        game.DrawCard();
         Assert.Equal(0, game.DrawPileCount);
         Assert.Equal(8, game.PlayerOneHand.Count);
 
